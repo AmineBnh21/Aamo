@@ -1,0 +1,5 @@
+captures/
+.taste-skill/
+_src/raw/
+_src/*.html
+node_modules/
