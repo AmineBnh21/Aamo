@@ -104,7 +104,6 @@ function footer(root) {
   <div class="t-mail"><p class="small muted">Écrire à l’agence</p><a class="mail link" href="mailto:contact@aamo.fr">contact@aamo.fr</a></div>
   <div class="t-word" aria-hidden="true"><span><b>A</b>amo</span></div>
   <a class="t-go" href="${root}contact/index.html"><span>Un projet à piloter ?</span>${arrowSvg}</a>
-  <p class="credits small">Photographies des références : © leurs auteurs, crédités sur chaque fiche. Plan scénographique de Lyon vers 1550, domaine public, via Wikimedia Commons. Fonds de carte : france-geojson d’après IGN Admin Express (Licence Ouverte) et world.geo.json.</p>
 </footer>`;
 }
 
